@@ -1,0 +1,348 @@
+:root {
+  --navy:#002B5B;
+  --crimson:#A50104;
+  --cream:#F8F5F0;
+  --teal:#159895;
+}
+
+
+/* Replace the existing #fixedSubmitBtn style with this */
+#fixedSubmitBtn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  padding: 10px 20px; /* Reduced padding */
+  width: auto; /* Remove full width */
+  min-width: 180px; /* Reduced minimum width */
+  max-width: 250px; /* Reduced maximum width */
+  display: none;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 20px; /* Slightly smaller radius */
+  font-size: 14px; /* Smaller font */
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2); /* Smaller shadow */
+  transition: all 0.3s ease;
+}
+
+#fixedSubmitBtn:hover {
+  transform: translateY(-1px); /* Smaller hover effect */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+#fixedSubmitBtn:active {
+  transform: translateY(0);
+}
+
+#fixedSubmitBtn.show {
+  display: block;
+  animation: slideInRight 0.3s ease;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+
+body{
+  margin:0;
+  background:var(--cream);
+  font-family:Arial, Helvetica, sans-serif;
+  color:var(--navy);
+}
+
+header{
+  background:var(--navy);
+  color:#fff;
+  padding:14px 20px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo{
+  width:60px;
+  height:60px;
+  object-fit:contain;
+  border-radius:10px;
+  background:#fff;
+}
+
+header h1{
+  margin:0;
+  font-size:1.5rem;
+}
+
+.hero{
+  padding:55px 15px 30px;
+  text-align:center;
+}
+
+.selector-group{
+  max-width:450px;
+  margin:25px auto;
+}
+
+.select-box{
+  width:100%;
+  padding:12px;
+  margin-bottom:18px;
+  border-radius:8px;
+  border:2px solid var(--navy);
+  font-size:1rem;
+}
+
+#classGrid, #subjectGrid{
+  max-width:700px;
+  margin:20px auto 40px;
+  padding:10px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:16px;
+}
+
+.class-card, .subject-card{
+  background:white;
+  border:2px solid var(--navy);
+  border-radius:10px;
+  padding:18px;
+  height:85px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.class-card:hover, .subject-card:hover{
+  background:var(--navy);
+  color:white;
+}
+
+footer{
+  background:var(--navy);
+  color:white;
+  padding:22px 10px;
+  text-align:center;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#F8F5F0;
+  color:#002B5B;
+}
+header{
+  background:#002B5B;
+  padding:15px 20px;
+  color:white;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+header a{
+  margin-left:auto;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+section{
+  max-width:900px;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+h2{
+  margin-top:0;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#F8F5F0;
+  color:#002B5B;
+}
+header{
+  background:#002B5B;
+  padding:15px 20px;
+  color:white;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+header a{
+  margin-left:auto;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+section{
+  max-width:900px;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+h2{
+  margin-top:0;
+}
+label{
+  font-weight:bold;
+}
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:8px;
+  margin-bottom:18px;
+  border-radius:5px;
+  border:2px solid #002B5B;
+  font-size:1rem;
+}
+button{
+  padding:12px 25px;
+  background:#002B5B;
+  border:none;
+  color:white;
+  border-radius:6px;
+  font-size:1rem;
+  cursor:pointer;
+  font-weight:bold;
+}
+button:hover{
+  background:#001A3A;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.navbar {
+    /* background: rgba(0, 0, 0, 0.75); */
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #ffd700;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 150px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #0066cc;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #004c99;
+}
+
+
+
+
+/* //here  */
+
+// =============================================
+// 12. CSS FOR CLOUD SYNC STATUS
+// =============================================
+
+// Add this to your existing CSS (styles1.css):
+
+.cloud-sync-status {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: #2196F3;
+  color: white;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 9998;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.cloud-sync-status.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cloud-sync-status.success {
+  background: #4CAF50;
+}
+
+.cloud-sync-status.warning {
+  background: #ff9800;
+}
+
+.cloud-sync-status.error {
+  background: #f44336;
+}
+
+.cloud-status-icon {
+  font-size: 16px;
+}
